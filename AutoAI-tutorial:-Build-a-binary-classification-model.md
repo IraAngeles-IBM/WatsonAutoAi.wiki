@@ -16,11 +16,12 @@ Feature columns
 
 Feature columns are columns that contain the attributes on which the machine learning model will base predictions. In this historical data, there are four feature columns:
 
-GENDER: Customer gender
-AGE: Customer age
-MARITAL_STATUS: “Married”, “Single”, or “Unspecified”
-PROFESSION: General category of the customer’s profession, such “Hospitality” or “Sales”, or simply “Other”
-What do you want to predict?
+* GENDER: Customer gender
+* AGE: Customer age
+* MARITAL_STATUS: “Married”, “Single”, or “Unspecified”
+* PROFESSION: General category of the customer’s profession, such “Hospitality” or “Sales”, or simply “Other”
+
+**What do you want to predict?**
 
 You will be asked to choose the column label representing the values your model will predict.
 
