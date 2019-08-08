@@ -13,7 +13,7 @@ You can view the sample data file in a text editor or spreadsheet program:
 
 Preview of training data
 
-![Preview of training data](sample_data.png)
+![Preview of training data](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/sample_data.png)
 
 Feature columns
 
