@@ -20,4 +20,4 @@ Once the pipeline creation is complete, you can view and compare the ranked pipe
 
 ![Pipeline leaderboard](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/pipeline.png)
 
-Choose Save model from the action menu for Pipeline 1. This saves the pipeline as a Machine Learning asset in your project.
+Choose **Save model** from the action menu for Pipeline 1. This saves the pipeline as a Machine Learning asset in your project.
