@@ -3,6 +3,7 @@
 ![add to project auto ai](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/auto_ai.png) 
 2. In the page that opens, fill in the basic fields: 
 * Specify a name and optional description for your new model. 
+![Define autoai](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/create_auto_ai.png)
 * Confirm that the **IBM Watson Machine Learning Service** instance that you associated with your project is selected in the Machine Learning Service section. 
 ![Watson ML](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/WML_create.png)
 3. Click **Create**.
