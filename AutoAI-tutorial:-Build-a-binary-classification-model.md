@@ -10,7 +10,25 @@ Download the sample training data file to your local computer from here: GoSales
 The sample data is structured: in rows and columns, and saved in a .csv file.
 
 You can view the sample data file in a text editor or spreadsheet program:
+
 Preview of training data
+
+GENDER	AGE	MARITAL_STATUS	PROFESSION	IS_TENT	PRODUCT_LINE	PURCHASE_AMOUNT
+M	27	Single	Professional	TRUE	Camping Equipment	144.78
+F	39	Married	Other	FALSE	Outdoor Protection	144.83
+F	39	Married	Other	FALSE	Outdoor Protection	137.37
+F	56	Unspecified	Hospitality	FALSE	Personal Accessories	92.61
+M	45	Married	Retired	FALSE	Golf Equipment	119.04
+M	45	Married	Retired	FALSE	Golf Equipment	123.76
+F	39	Married	Other	FALSE	Outdoor Protection	142.23
+F	49	Married	Other	FALSE	Golf Equipment	105.96
+F	49	Married	Other	FALSE	Golf Equipment	109.21
+M	47	Married	Retired	FALSE	Golf Equipment	117.58
+M	47	Married	Retired	FALSE	Golf Equipment	115.03
+M	21	Single	Retail	FALSE	Personal Accessories	112.03
+F	66	Married	Other	FALSE	Golf Equipment	108.11
+F	35	Married	Professional	FALSE	Golf Equipment	152.95
+M	20	Single	Sales	TRUE	Mountaineering Equipment	124.66
 
 Feature columns
 
