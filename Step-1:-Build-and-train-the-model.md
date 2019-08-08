@@ -11,11 +11,13 @@ Upload the training data file, GoSales.csv, from your local computer by dragging
 
 2. Click **Run experiment**. As the model trains, you will see an infographic that shows the process of building the pipelines.  
 
-![Building model pipelines](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/pipeline.png)
+![Building model pipelines](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/run_autoai.png)
 
 For a list of estimators available with each machine learning technique in AutoAI, see: AutoAI implementation detail
 
 ## 1.4 Choose a pipeline
-Once the pipeline creation is complete, you can view and compare the ranked pipelines in a leaderboard. Pipeline leaderboard
+Once the pipeline creation is complete, you can view and compare the ranked pipelines in a leaderboard. 
+
+![Pipeline leaderboard](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/pipeline.png)
 
 Choose Save model from the action menu for Pipeline 1. This saves the pipeline as a Machine Learning asset in your project.
