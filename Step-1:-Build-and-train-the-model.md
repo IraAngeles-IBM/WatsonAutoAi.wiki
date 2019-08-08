@@ -1,5 +1,11 @@
 ## 1.1 Specify basic model details
-From the Assets page of your project in Watson Studio, click Add to project and choose AUTOAI EXPERIMENT. In the page that opens, fill in the basic fields: Specify a name and optional description for your new model. Confirm that the IBM Watson Machine Learning service instance that you associated with your project is selected in the Machine Learning Service section. Click Create.
+1. From the Assets page of your project in Watson Studio, click **Add to project** and choose AUTOAI EXPERIMENT. 
+2. In the page that opens, fill in the basic fields: 
+* Specify a name and optional description for your new model. 
+* Confirm that the **IBM Watson Machine Learning Service** instance that you associated with your project is selected in the Machine Learning Service section. 
+![Watson ML](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/WML_create.png)
+3. Click **Create**.
+![Create Model](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/auto_ai_createWML.png)
 
 ## 1.2 Add training data
 Upload the training data file, GoSales.csv, from your local computer by dragging the file onto the data panel or by clicking browse and then following the prompts.
