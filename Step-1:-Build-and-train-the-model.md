@@ -1,5 +1,6 @@
 ## 1.1 Specify basic model details
-1. From the Assets page of your project in Watson Studio, click **Add to project** and choose AUTOAI EXPERIMENT. 
+1. From the Assets page of your project in Watson Studio, click **Add to project** and choose AUTOAI EXPERIMENT.
+![add to project auto ai](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/auto_ai.png) 
 2. In the page that opens, fill in the basic fields: 
 * Specify a name and optional description for your new model. 
 * Confirm that the **IBM Watson Machine Learning Service** instance that you associated with your project is selected in the Machine Learning Service section. 
