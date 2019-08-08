@@ -1,4 +1,3 @@
-# Step 1: Build and train the model
 ## 1.1 Specify basic model details
 From the Assets page of your project in Watson Studio, click Add to project and choose AUTOAI EXPERIMENT. In the page that opens, fill in the basic fields: Specify a name and optional description for your new model. Confirm that the IBM Watson Machine Learning service instance that you associated with your project is selected in the Machine Learning Service section. Click Create.
 
