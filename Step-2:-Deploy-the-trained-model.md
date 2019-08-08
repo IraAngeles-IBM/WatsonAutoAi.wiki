@@ -10,8 +10,8 @@ From the model details page:
 * Click the **Deployments** tab. 
 * Click **Add Deployment**. 
 * In the page that opens, fill in the fields: 
-* * Specify a name for the deployment. 
-* * Select “Web service” as the **Deployment type**. 
-* * Click **Save**. 
+** Specify a name for the deployment. 
+** Select “Web service” as the **Deployment type**. 
+** Click **Save**. 
 
 After you save the deployment, click on the deployment name to view the deployment details page.
