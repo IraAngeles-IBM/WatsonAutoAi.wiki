@@ -8,4 +8,4 @@ Note that the test data replicates the data fields for the model with the except
 
 * Click **Predict** to predict whether a customer with the entered attributes is likely to buy a tent. The resulting prediction indicates that a customer with the attributes entered has a very high probability of purchasing a tent.
 
-* Tent model prediction
+![Tent model prediction](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/Predictor_test.png)
