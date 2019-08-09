@@ -2,7 +2,8 @@ You can test the deployed model from the deployment details page:
 
 * On the **Test** tab of the deployment details page, enter the following test data.
 
-`{"input_data":[{ "fields": ["GENDER","AGE","MARITAL_STATUS","PROFESSION","PRODUCT_LINE","PURCHASE_AMOUNT"], "values": [["M",27,"Single", "Professional","Camping Equipment",144.78]] }]}`
+```Json
+{"input_data":[{ "fields": ["GENDER","AGE","MARITAL_STATUS","PROFESSION","PRODUCT_LINE","PURCHASE_AMOUNT"], "values": [["M",27,"Single", "Professional","Camping Equipment",144.78]] }]}```
 
 Note that the test data replicates the data fields for the model with the exception of the prediction field.
 
