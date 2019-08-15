@@ -4,7 +4,11 @@
 
 * Create a project in Watson Studio
 
+1. Start by creating a project
 ![Create Project in Watson Studio](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/ws_create_project.png)
+
+2. Project creation details
+![Create Project Details](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/watson_studio_create.png)
 
 ## Sample data
 
