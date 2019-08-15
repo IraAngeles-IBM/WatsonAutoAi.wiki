@@ -1,4 +1,4 @@
-## Create a project in Watson Studio
+* Create a project in Watson Studio
 
 ## Sample data
 
