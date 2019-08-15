@@ -1,4 +1,10 @@
+* Create Watson Studio Service
+
+![Create Watson Studio Service](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/create_watson_studio.png)
+
 * Create a project in Watson Studio
+
+![Create Project in Watson Studio](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/ws_create_project.png)
 
 ## Sample data
 
