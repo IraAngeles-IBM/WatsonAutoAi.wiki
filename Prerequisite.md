@@ -10,6 +10,7 @@
 2. Project creation details
 ![Create Project Details](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/watson_studio_create.png)
 
+
 ## Sample data
 
 Download the sample training data file to your local computer from here: [GoSales.csv](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/GoSales.csv) external link
