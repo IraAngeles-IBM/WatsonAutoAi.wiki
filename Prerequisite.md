@@ -1,6 +1,7 @@
 ## Create a project in Watson Studio
 
-Sample data
+## Sample data
+
 Download the sample training data file to your local computer from here: [GoSales.csv](https://github.com/IraAngeles-IBM/WatsonAutoAi/blob/master/GoSales.csv) external link
 
 The sample data is structured: in rows and columns, and saved in a .csv file.
